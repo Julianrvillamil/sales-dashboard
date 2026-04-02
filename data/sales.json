@@ -1,0 +1,163 @@
+{
+  "company": "Apex Commerce Inc.",
+  "year": 2025,
+  "currency": "USD",
+  "monthly_data": [
+    {
+      "month": "January",
+      "revenue": 124500,
+      "expenses": 89200,
+      "units_sold": 1840,
+      "top_products": [
+        { "name": "Wireless Headphones Pro", "revenue": 31200 },
+        { "name": "Smart Watch Ultra", "revenue": 27800 },
+        { "name": "Portable Speaker X", "revenue": 22100 },
+        { "name": "USB-C Hub Elite", "revenue": 18400 },
+        { "name": "Ergonomic Keyboard", "revenue": 12600 }
+      ]
+    },
+    {
+      "month": "February",
+      "revenue": 118200,
+      "expenses": 85600,
+      "units_sold": 1720,
+      "top_products": [
+        { "name": "Wireless Headphones Pro", "revenue": 29500 },
+        { "name": "Smart Watch Ultra", "revenue": 25400 },
+        { "name": "Portable Speaker X", "revenue": 21800 },
+        { "name": "USB-C Hub Elite", "revenue": 17200 },
+        { "name": "Ergonomic Keyboard", "revenue": 11900 }
+      ]
+    },
+    {
+      "month": "March",
+      "revenue": 135800,
+      "expenses": 92100,
+      "units_sold": 2010,
+      "top_products": [
+        { "name": "Wireless Headphones Pro", "revenue": 34100 },
+        { "name": "Smart Watch Ultra", "revenue": 30200 },
+        { "name": "Portable Speaker X", "revenue": 24500 },
+        { "name": "USB-C Hub Elite", "revenue": 19800 },
+        { "name": "Ergonomic Keyboard", "revenue": 14200 }
+      ]
+    },
+    {
+      "month": "April",
+      "revenue": 142300,
+      "expenses": 95800,
+      "units_sold": 2150,
+      "top_products": [
+        { "name": "Wireless Headphones Pro", "revenue": 35800 },
+        { "name": "Smart Watch Ultra", "revenue": 31500 },
+        { "name": "Portable Speaker X", "revenue": 25900 },
+        { "name": "USB-C Hub Elite", "revenue": 21200 },
+        { "name": "Ergonomic Keyboard", "revenue": 14800 }
+      ]
+    },
+    {
+      "month": "May",
+      "revenue": 151200,
+      "expenses": 98400,
+      "units_sold": 2280,
+      "top_products": [
+        { "name": "Wireless Headphones Pro", "revenue": 38200 },
+        { "name": "Smart Watch Ultra", "revenue": 33100 },
+        { "name": "Portable Speaker X", "revenue": 27400 },
+        { "name": "USB-C Hub Elite", "revenue": 22800 },
+        { "name": "Ergonomic Keyboard", "revenue": 15600 }
+      ]
+    },
+    {
+      "month": "June",
+      "revenue": 148700,
+      "expenses": 101200,
+      "units_sold": 2190,
+      "top_products": [
+        { "name": "Wireless Headphones Pro", "revenue": 37400 },
+        { "name": "Smart Watch Ultra", "revenue": 32600 },
+        { "name": "Portable Speaker X", "revenue": 26800 },
+        { "name": "USB-C Hub Elite", "revenue": 22100 },
+        { "name": "Ergonomic Keyboard", "revenue": 15300 }
+      ]
+    },
+    {
+      "month": "July",
+      "revenue": 139500,
+      "expenses": 96800,
+      "units_sold": 2050,
+      "top_products": [
+        { "name": "Wireless Headphones Pro", "revenue": 34900 },
+        { "name": "Smart Watch Ultra", "revenue": 30800 },
+        { "name": "Portable Speaker X", "revenue": 25200 },
+        { "name": "USB-C Hub Elite", "revenue": 20600 },
+        { "name": "Ergonomic Keyboard", "revenue": 14500 }
+      ]
+    },
+    {
+      "month": "August",
+      "revenue": 156800,
+      "expenses": 104500,
+      "units_sold": 2340,
+      "top_products": [
+        { "name": "Wireless Headphones Pro", "revenue": 39500 },
+        { "name": "Smart Watch Ultra", "revenue": 34200 },
+        { "name": "Portable Speaker X", "revenue": 28300 },
+        { "name": "USB-C Hub Elite", "revenue": 23400 },
+        { "name": "Ergonomic Keyboard", "revenue": 16100 }
+      ]
+    },
+    {
+      "month": "September",
+      "revenue": 163400,
+      "expenses": 108200,
+      "units_sold": 2460,
+      "top_products": [
+        { "name": "Wireless Headphones Pro", "revenue": 41200 },
+        { "name": "Smart Watch Ultra", "revenue": 35800 },
+        { "name": "Portable Speaker X", "revenue": 29500 },
+        { "name": "USB-C Hub Elite", "revenue": 24600 },
+        { "name": "Ergonomic Keyboard", "revenue": 16900 }
+      ]
+    },
+    {
+      "month": "October",
+      "revenue": 171200,
+      "expenses": 112400,
+      "units_sold": 2580,
+      "top_products": [
+        { "name": "Wireless Headphones Pro", "revenue": 43100 },
+        { "name": "Smart Watch Ultra", "revenue": 37500 },
+        { "name": "Portable Speaker X", "revenue": 30900 },
+        { "name": "USB-C Hub Elite", "revenue": 25800 },
+        { "name": "Ergonomic Keyboard", "revenue": 17600 }
+      ]
+    },
+    {
+      "month": "November",
+      "revenue": 189600,
+      "expenses": 121800,
+      "units_sold": 2890,
+      "top_products": [
+        { "name": "Wireless Headphones Pro", "revenue": 47800 },
+        { "name": "Smart Watch Ultra", "revenue": 41500 },
+        { "name": "Portable Speaker X", "revenue": 34200 },
+        { "name": "USB-C Hub Elite", "revenue": 28600 },
+        { "name": "Ergonomic Keyboard", "revenue": 19500 }
+      ]
+    },
+    {
+      "month": "December",
+      "revenue": 204500,
+      "expenses": 128900,
+      "units_sold": 3120,
+      "top_products": [
+        { "name": "Wireless Headphones Pro", "revenue": 51600 },
+        { "name": "Smart Watch Ultra", "revenue": 44800 },
+        { "name": "Portable Speaker X", "revenue": 36900 },
+        { "name": "USB-C Hub Elite", "revenue": 30800 },
+        { "name": "Ergonomic Keyboard", "revenue": 21100 }
+      ]
+    }
+  ]
+}

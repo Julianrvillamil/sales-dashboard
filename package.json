@@ -1,0 +1,14 @@
+{
+  "name": "sales-dashboard",
+  "version": "1.0.0",
+  "description": "Sales analytics dashboard with charts and PDF reports",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "pdfkit": "^0.15.0"
+  }
+}
